@@ -60,7 +60,7 @@ targets:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: dev.aksel.permit
         INFOPLIST_KEY_CFBundleDisplayName: "Permit Prep"
-
+    scheme: {}
   AkselCivics:
     type: application
     platform: iOS
@@ -73,7 +73,7 @@ targets:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: dev.aksel.civics
         INFOPLIST_KEY_CFBundleDisplayName: "Civics Prep"
-
+    scheme: {}
   AkselHamRadio:
     type: application
     platform: iOS
@@ -89,7 +89,7 @@ targets:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: dev.aksel.hamradio
         INFOPLIST_KEY_CFBundleDisplayName: "Ham Radio"
-
+    scheme: {}
   AkselFood:
     type: application
     platform: iOS
@@ -102,7 +102,7 @@ targets:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: dev.aksel.food
         INFOPLIST_KEY_CFBundleDisplayName: "Food Handler"
-
+    scheme: {}
   AkselEPA608:
     type: application
     platform: iOS
@@ -115,7 +115,7 @@ targets:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: dev.aksel.epa608
         INFOPLIST_KEY_CFBundleDisplayName: "EPA 608 Prep"
-
+    scheme: {}
   AkselOSHA:
     type: application
     platform: iOS
@@ -128,7 +128,7 @@ targets:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: dev.aksel.osha
         INFOPLIST_KEY_CFBundleDisplayName: "OSHA 10 Prep"
-
+    scheme: {}
   AkselDrone:
     type: application
     platform: iOS
@@ -141,7 +141,7 @@ targets:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: dev.aksel.drone
         INFOPLIST_KEY_CFBundleDisplayName: "Part 107 Prep"
-
+    scheme: {}
   AkselBoating:
     type: application
     platform: iOS
@@ -154,7 +154,7 @@ targets:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: dev.aksel.boating
         INFOPLIST_KEY_CFBundleDisplayName: "Boating Prep"
-
+    scheme: {}
   AkselSAT:
     type: application
     platform: iOS
@@ -167,7 +167,7 @@ targets:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: dev.aksel.sat
         INFOPLIST_KEY_CFBundleDisplayName: "SAT Prep"
-
+    scheme: {}
   AkselGED:
     type: application
     platform: iOS
@@ -180,7 +180,7 @@ targets:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: dev.aksel.ged
         INFOPLIST_KEY_CFBundleDisplayName: "GED Prep"
-
+    scheme: {}
   AkselACT:
     type: application
     platform: iOS
@@ -193,7 +193,7 @@ targets:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: dev.aksel.act
         INFOPLIST_KEY_CFBundleDisplayName: "ACT Prep"
-
+    scheme: {}
   AkselRealEstate:
     type: application
     platform: iOS
@@ -209,7 +209,7 @@ targets:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: dev.aksel.realestate
         INFOPLIST_KEY_CFBundleDisplayName: "Real Estate"
-
+    scheme: {}
   AkselNursing:
     type: application
     platform: iOS
@@ -222,7 +222,7 @@ targets:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: dev.aksel.nursing
         INFOPLIST_KEY_CFBundleDisplayName: "Nursing Prep"
-
+    scheme: {}
   AkselAsvab:
     type: application
     platform: iOS
@@ -235,7 +235,7 @@ targets:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: dev.aksel.asvab
         INFOPLIST_KEY_CFBundleDisplayName: "ASVAB Prep"
-
+    scheme: {}
   AkselPtce:
     type: application
     platform: iOS
@@ -248,7 +248,7 @@ targets:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: dev.aksel.ptce
         INFOPLIST_KEY_CFBundleDisplayName: "Pharmacy Tech"
-
+    scheme: {}
   AkselPilot:
     type: application
     platform: iOS
@@ -261,7 +261,7 @@ targets:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: dev.aksel.pilot
         INFOPLIST_KEY_CFBundleDisplayName: "Pilot Prep"
-
+    scheme: {}
   AkselEmt:
     type: application
     platform: iOS
@@ -274,7 +274,7 @@ targets:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: dev.aksel.emt
         INFOPLIST_KEY_CFBundleDisplayName: "EMT Prep"
-
+    scheme: {}
   AkselSie:
     type: application
     platform: iOS
@@ -287,3 +287,4 @@ targets:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: dev.aksel.sie
         INFOPLIST_KEY_CFBundleDisplayName: "SIE Prep"
+    scheme: {}
