@@ -1,0 +1,17 @@
+name: gen
+on: [workflow_dispatch, push]
+jobs:
+  gen:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          cd ios
+          curl -fsSL -o xg.zip https://github.com/yonaskolb/XcodeGen/releases/download/2.43.0/xcodegen.zip
+          unzip -q xg.zip -d xg
+          xg/xcodegen/bin/xcodegen generate
+          ls -la
+      - uses: actions/upload-artifact@v4
+        with:
+          name: xcodeproj
+          path: ios/AkselShelf.xcodeproj
